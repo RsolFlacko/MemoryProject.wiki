@@ -1,0 +1,3 @@
+# Problemas encontrados(bugs)
+## Problema selección de cartas
+### Se presentó un problema ya que a la hora de seleccionar las cartas, ya no puedo seleccionar otras 2 diferentes a las que seleccioné al principio. Cada vez que un botón es clickeado se cambian los índices para obtener la posición de la carta clickeada, aquí se encuentra un bug ya que si se escogen dos cartas, ya no se pueden elegir otros dos pares pues los índices no se resetean. No se pudo arreglar.
